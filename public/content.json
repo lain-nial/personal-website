@@ -1,7 +1,7 @@
 {
   "site": {
     "name": "lain",
-    "updated": "2026.11.21"
+    "updated": "2026.12.03"
   },
   "projects": [
     {
@@ -20,6 +20,24 @@
       "tags": ["Canvas", "JavaScript", "神经网络", "数据可视化"],
       "links": [
         { "label": "在线体验", "url": "mlp-lab.html" }
+      ]
+    },
+    {
+      "id": "echo-dungeon",
+      "title": "千年回响",
+      "category": "网页游戏",
+      "year": "2026",
+      "status": "可体验",
+      "featured": false,
+      "visual": "editorial",
+      "summary": "一款以时间轮回、孤独与命运抉择为核心的网页游戏。探索被魔力核心封锁的宫殿，沿着自己的旧路线设置陷阱，并解锁四种结局与最终真相。",
+      "description": [
+        "勇者深入宫殿，试图摧毁不断召唤兽群袭击人类的魔力核心，却发现核心与宫殿无法被分割。",
+        "游戏包含随机水晶、区域守卫、冲刺闪避、路线记录、陷阱布防和四个可收集结局。达成全部结局后，可以进入真结局。"
+      ],
+      "tags": ["HTML", "Canvas", "JavaScript", "网页游戏", "叙事"],
+      "links": [
+        { "label": "开始游戏", "url": "echo/" }
       ]
     },
     {
