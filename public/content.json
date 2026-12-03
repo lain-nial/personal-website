@@ -1,18 +1,4 @@
-{
-  "id": "new-project",
-  "title": "千年回响",
-  "category": "游戏",
-  "year": "2026",
-  "status": "已发布",
-  "featured": false,
-  "visual": "grid",
-  "summary": "AI游戏开发",
-  "description": ["将一个想法落实到现实，实现游戏性和叙事性的结合"],
-  "tags": ["JavaScript"],
-  "links": [
-    { "label": "打开项目", "url": "https://lain-nial.github.io/personal-website/echo/" }
-  ]
-}
+
 {
   "site": {
     "name": "lain",
